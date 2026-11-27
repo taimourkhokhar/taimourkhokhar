@@ -1,16 +1,20 @@
-## Hi there 👋
+# Hi, I'm Taimour Khokhar 👋
 
-<!--
-**taimourkhokhar/taimourkhokhar** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**MERN Stack Developer** from Lahore, currently diving into **AI/ML**.
 
-Here are some ideas to get you started:
+- 💻 I build web apps with MongoDB, Express, React and Node.js
+- 🤖 Learning Python, AI and machine learning
+- 📫 Reach me at [taimouriftikhar2@gmail.com](mailto:taimouriftikhar2@gmail.com)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🛠️ Tech Stack
+
+![Tech stack](https://skillicons.dev/icons?i=mongodb,express,react,nodejs,js,python,git,github)
+
+## 🚀 Projects
+
+| Project | About |
+|---|---|
+| [AI/ML Projects](https://github.com/taimourkhokhar/aiml-projects) | End-to-end AI and ML projects |
+| [AI/ML Learning Journey](https://github.com/taimourkhokhar/ai-ml-learning-journey) | Daily Python and AI/ML practice, exercises and mini projects |
+| [Web Development Projects](https://github.com/taimourkhokhar/web-development-projects) | JavaScript, React and full-stack applications |
+| [Task Manager (React)](https://github.com/taimourkhokhar/Simple-Task-Manager-with-React) | Add, delete and manage tasks |
