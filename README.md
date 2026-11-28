@@ -9,9 +9,23 @@
 
 ## 🤖 AI/ML
 
-![AI/ML skills](https://skillicons.dev/icons?i=py,sklearn)
+![Core AI/ML](https://skillicons.dev/icons?i=py,sklearn,pytorch,tensorflow)
 
-Python • NumPy • Pandas • Scikit-learn
+**Data and Visualization**
+
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
+![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge)
+![Seaborn](https://img.shields.io/badge/Seaborn-4C72B0?style=for-the-badge)
+
+**NLP, Agentic AI and AI Agents**
+
+![NLP](https://img.shields.io/badge/NLP-6A1B9A?style=for-the-badge)
+![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white)
+![LangGraph](https://img.shields.io/badge/LangGraph-1C3C3C?style=for-the-badge&logo=langgraph&logoColor=white)
+![LangSmith](https://img.shields.io/badge/LangSmith-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white)
+![Agentic AI](https://img.shields.io/badge/Agentic_AI-00695C?style=for-the-badge)
+![AI Agents](https://img.shields.io/badge/AI_Agents-00695C?style=for-the-badge)
 
 ## ⚙️ Currently Learning: MLOps
 
