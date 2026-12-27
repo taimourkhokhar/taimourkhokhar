@@ -1,46 +1,57 @@
-# Hi, I'm Taimour Khokhar 👋
+![Taimour Khokhar. AI agents, automation and MLOps. From the first idea to a live product.](images/banner.jpg)
 
-**AI/ML Engineer and MERN Stack Developer** from Lahore.
+I'm an AI engineer from Lahore, Pakistan. I build AI agents and automations that do real work, and I put them online: the AI, the backend, the interface, the tests and the deployment.
 
-- 🤖 My main focus is AI and machine learning
-- ⚙️ Currently learning MLOps, Linux and Docker
-- 💻 I also build web apps with the MERN stack
-- 📫 Reach me at [taimouriftikhar2@gmail.com](mailto:taimouriftikhar2@gmail.com)
+**My rule:** the AI may suggest, but code checks it, and a person makes the important decisions.
 
-## 🤖 AI/ML
+## Live projects
 
-![Core AI/ML](https://skillicons.dev/icons?i=py,sklearn,pytorch,tensorflow)
+<table>
+<tr>
+<td width="33%" valign="top">
+<a href="https://fuuklnjzskrpfj2fmfeyht6wyu0fxztj.lambda-url.us-east-1.on.aws/"><img src="images/footnote.jpg" alt="Three AI agents read three websites at the same time"></a>
+<h3>Multi-agent lead research</h3>
+<p>A lead agent and its team search the web, read websites and doubt every result. Each fact links to the exact sentence it came from. Approved leads go to HubSpot.</p>
+<p><sub>LangGraph, LangSmith, FastAPI, Postgres, AWS</sub></p>
+<p><a href="https://fuuklnjzskrpfj2fmfeyht6wyu0fxztj.lambda-url.us-east-1.on.aws/"><b>Live demo</b></a> &nbsp; <a href="https://github.com/taimourkhokhar/multi-agent-lead-research">Code</a></p>
+</td>
+<td width="33%" valign="top">
+<a href="https://no67rox77vv5va3nrpflo2j4vq0lnmaf.lambda-url.us-east-1.on.aws/"><img src="images/invoice.jpg" alt="An invoice whose lines are checked, with 180 dollars missing"></a>
+<h3>Invoice automation</h3>
+<p>From Gmail to Google Sheets with n8n. AI reads each invoice, code checks every sum, and a person approves. 533 of 533 values were right on 15 test files.</p>
+<p><sub>n8n, Gemini, FastAPI, Postgres, AWS</sub></p>
+<p><a href="https://no67rox77vv5va3nrpflo2j4vq0lnmaf.lambda-url.us-east-1.on.aws/"><b>Live demo</b></a> &nbsp; <a href="https://github.com/taimourkhokhar/invoice-automation-n8n-ai">Code</a></p>
+</td>
+<td width="33%" valign="top">
+<a href="https://syzyutmf4hs6w7trkueu4itdwi0zcuxp.lambda-url.us-east-1.on.aws/"><img src="images/clinic.jpg" alt="An AI receptionist offers free times"></a>
+<h3>AI receptionist</h3>
+<p>Answers from a clinic's own documents, books real free times and hands medical questions to a person. Tested with 50 people who want the same time at once.</p>
+<p><sub>RAG, Gemini, FastAPI, Postgres, AWS</sub></p>
+<p><a href="https://syzyutmf4hs6w7trkueu4itdwi0zcuxp.lambda-url.us-east-1.on.aws/"><b>Live demo</b></a> &nbsp; <a href="https://github.com/taimourkhokhar/clinic-ai-receptionist">Code</a></p>
+</td>
+</tr>
+</table>
 
-**Data and Visualization**
+These are demo projects. The companies, people and documents in them are invented.
 
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
-![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge)
-![Seaborn](https://img.shields.io/badge/Seaborn-4C72B0?style=for-the-badge)
+## Machine learning
 
-**NLP, Agentic AI and AI Agents**
+| Project | What it does | Built with |
+|---|---|---|
+| [Potato disease detection](https://github.com/taimourkhokhar/aiml-projects/tree/main/Potato-disease-dl) | Recognises early and late blight in photos of leaves | TensorFlow, FastAPI, React, Docker, AWS EC2 |
+| [Customer churn prediction](https://github.com/taimourkhokhar/aiml-projects/tree/main/Customer_Churn_Prediction) | Predicts which telecom customers may leave | scikit-learn, FastAPI, React |
+| [PakEstate AI](https://github.com/taimourkhokhar/aiml-projects/tree/main/Pakestate_AI) | Estimates house prices in Pakistan from messy real data | scikit-learn, FastAPI, React |
 
-![NLP](https://img.shields.io/badge/NLP-6A1B9A?style=for-the-badge)
-![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white)
-![LangGraph](https://img.shields.io/badge/LangGraph-1C3C3C?style=for-the-badge&logo=langgraph&logoColor=white)
-![LangSmith](https://img.shields.io/badge/LangSmith-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white)
-![Agentic AI](https://img.shields.io/badge/Agentic_AI-00695C?style=for-the-badge)
-![AI Agents](https://img.shields.io/badge/AI_Agents-00695C?style=for-the-badge)
+## What I work with
 
-## ⚙️ Currently Learning: MLOps
-
-![Learning](https://skillicons.dev/icons?i=linux,docker,git,github)
-
-## 💻 Web Development
-
-![MERN](https://skillicons.dev/icons?i=mongodb,express,react,nodejs,js)
-
-## 🚀 Featured Projects
-
-| Project | About |
+| Area | Tools |
 |---|---|
-| [PakEstate AI](https://github.com/taimourkhokhar/aiml-projects/tree/main/Pakestate_AI) | AI project focused on real estate in Pakistan |
-| [Potato Disease Detection](https://github.com/taimourkhokhar/aiml-projects/tree/main/Potato-disease-dl) | Deep learning model for identifying potato plant diseases |
-| [Task Agent](https://github.com/taimourkhokhar/aiml-projects/tree/main/Task%20Agent) | AI agent for handling tasks |
+| **AI agents** | LangGraph, LangChain, LangSmith, MCP, RAG, tool calling, human approval |
+| **Automation** | n8n, Gmail, Google Sheets, HubSpot, REST APIs |
+| **Machine learning** | Python, PyTorch, TensorFlow, scikit-learn, pandas, NLP |
+| **MLOps and DevOps** | Docker, AWS (Lambda, EC2, CloudFormation), GitHub Actions, automatic tests, evaluation |
+| **Web** | FastAPI, PostgreSQL, React, Node.js, MongoDB, JavaScript |
 
-📂 More work: [AI/ML projects](https://github.com/taimourkhokhar/aiml-projects) • [Learning journey](https://github.com/taimourkhokhar/ai-ml-learning-journey) • [Web projects](https://github.com/taimourkhokhar/web-development-projects)
+## Contact
+
+Do you have a task that costs your team too much time? Write to me: [taimouriftikhar2@gmail.com](mailto:taimouriftikhar2@gmail.com)
