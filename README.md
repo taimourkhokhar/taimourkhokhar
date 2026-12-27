@@ -1,6 +1,8 @@
-![Taimour Khokhar. AI agents, automation and MLOps. From the first idea to a live product.](images/banner.jpg)
+![Taimour Khokhar, AI Agent Developer. Agentic AI, Chatbots, Automation. Python, AWS, MLOps.](images/banner-2.jpg)
 
-I'm an AI engineer from Lahore, Pakistan. I build AI agents and automations that do real work, and I put them online: the AI, the backend, the interface, the tests and the deployment.
+### AI Agent Developer | Agentic AI, Chatbots, Automation | Python, AWS
+
+I'm an AI/ML engineer from Lahore, Pakistan. I build AI agents, chatbots and automations that do real work, and I put them online: the AI, the backend, the interface, the tests and the deployment.
 
 **My rule:** the AI may suggest, but code checks it, and a person makes the important decisions.
 
@@ -42,15 +44,17 @@ These are demo projects. The companies, people and documents in them are invente
 | [Customer churn prediction](https://github.com/taimourkhokhar/aiml-projects/tree/main/Customer_Churn_Prediction) | Predicts which telecom customers may leave | scikit-learn, FastAPI, React |
 | [PakEstate AI](https://github.com/taimourkhokhar/aiml-projects/tree/main/Pakestate_AI) | Estimates house prices in Pakistan from messy real data | scikit-learn, FastAPI, React |
 
-## What I work with
+## What I can do for you
 
-| Area | Tools |
-|---|---|
-| **AI agents** | LangGraph, LangChain, LangSmith, MCP, RAG, tool calling, human approval |
-| **Automation** | n8n, Gmail, Google Sheets, HubSpot, REST APIs |
-| **Machine learning** | Python, PyTorch, TensorFlow, scikit-learn, pandas, NLP |
-| **MLOps and DevOps** | Docker, AWS (Lambda, EC2, CloudFormation), GitHub Actions, automatic tests, evaluation |
-| **Web** | FastAPI, PostgreSQL, React, Node.js, MongoDB, JavaScript |
+| Area | What I do | Tools |
+|---|---|---|
+| **AI agents and agentic AI** | Teams of agents that plan, use tools, check each other and stop for a person | LangGraph, LangChain, LangSmith, MCP |
+| **AI chatbots** | Assistants that answer from your own documents and book or hand over | RAG, Google Gemini, FastAPI |
+| **Automation** | Workflows between email, spreadsheets and CRM | n8n, Google Sheets, HubSpot, REST APIs |
+| **AI and machine learning** | Models for images, text and business data | Python, PyTorch, TensorFlow, scikit-learn, NLP |
+| **MLOps** | Models and agents as an API, with test cases, tracing and cost limits | Docker, FastAPI, LangSmith, GitHub Actions |
+| **DevOps** | Automatic tests and deployment to the cloud | AWS Lambda, EC2, CloudFormation, Docker, Linux |
+| **Web** | The interface and backend around the AI | React, Node.js, PostgreSQL, MongoDB |
 
 ## Contact
 
